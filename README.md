@@ -22,7 +22,7 @@ This is a **Linux port of the original Delphi/VCL Windows application by [Sulako
 
 ### 1. Requirements
 
-- Linux with a USB port for the controller (Arduino Leonardo flashed with the [AFFBWheel firmware](https://github.com/vsulako/AFFBWheel), USB ID `2341:8036`)
+- Linux with a USB port for the controller (Arduino Leonardo flashed with the [AFFBWheel firmware](https://github.com/vsulako/AFFBWheel)
 - Python 3.9+
 - PySide6
 

@@ -1,0 +1,3 @@
+# Grant the active local session user access to hidraw devices
+# (needed by affbwheel_gui.py; default Arch permissions are root:root 0600)
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0660", GROUP="wheel", TAG+="uaccess"

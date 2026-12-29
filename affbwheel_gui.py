@@ -390,6 +390,7 @@ class BarWidget(QWidget):
                 fill = int(w * (self.value + 32768) / 65536)
                 p.drawRect(0, 0, fill, h)
         p.setPen(QPen(QColor(0xA0, 0xA0, 0xA0)))
+        p.setBrush(Qt.NoBrush)
         p.drawRect(0, 0, w - 1, h - 1)
 
 
